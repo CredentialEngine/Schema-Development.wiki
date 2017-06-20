@@ -172,7 +172,7 @@ Update on this issue (see also second half of #319).
 The discussion above treats linking a term definition to its history through 1-n instances of  skos:changeNote  defining the term's relationship to 1-n instances of cs:ChangeSet . The difference below creates a new entity ( meta:ChangeHistory ) and the use of a single  skos:changeNote  property per term pointing to this new class where an index of 1-n changes is maintained. In the image below, the change from the top of this issue is illustrated through the addition of the yellow (history) node:
 
 
-https://cloud.githubusercontent.com/assets/2939046/22890422/25dab52c-f1c1-11e6-950e-fa434f1280df.png
+https://cloud.githubusercontent.com/assets/2939046/22890422/25dab52c-f1c1-11e6-950e-fa434f1280df.png 
 
 managing_change-2
 
